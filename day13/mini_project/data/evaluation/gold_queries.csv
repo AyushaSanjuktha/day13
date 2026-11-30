@@ -1,0 +1,31 @@
+id,question,answerable,gold_doc,gold_phrase,must_include
+Q01,How many casual leave days do employees receive annually?,yes,hr_leave_policy.md,12 Casual Leave (CL) days,12 CL
+Q02,How many sick leave days are provided annually?,yes,hr_leave_policy.md,8 Sick Leave (SL) days,8 SL
+Q03,By what date must carried-forward casual leave be used?,yes,hr_leave_policy.md,used by March 31,March 31
+Q04,How early must employees submit casual leave requests?,yes,hr_leave_policy.md,2 working days in advance,2 working days
+Q05,What is the minimum password length required by the IT policy?,yes,it_policy.md,at least 12 characters,12 characters
+Q06,Is half-day casual leave allowed?,yes,hr_leave_policy.md,Half-day leave is allowed,Half-day
+Q07,When can employees request sick leave?,yes,hr_leave_policy.md,same day or within 2 working days,Same day / 2 days
+Q08,Within how many days must managers approve or reject leave requests?,yes,hr_leave_policy.md,approve or reject requests within 2 working days,2 working days
+Q09,Who can handle a leave request if the manager is unavailable?,yes,hr_leave_policy.md,backup approver can handle the request,Backup approver
+Q10,Can employees take more leave than their available balance?,yes,hr_leave_policy.md,exceed their available leave balance,Cannot exceed balance
+Q11,What happens when employees take additional leave beyond their balance?,yes,hr_leave_policy.md,Leave Without Pay (LOP),LOP
+Q12,Until when can an employee cancel an approved leave request?,yes,hr_leave_policy.md,before the leave start date,Before start date
+Q13,Can unused sick leave be carried forward?,yes,hr_leave_policy.md,SL cannot be carried forward,No carry-forward
+Q14,Is multi-factor authentication mandatory for company accounts?,yes,it_policy.md,mandatory for all company accounts,MFA mandatory
+Q15,What should employees do when leaving their desks?,yes,it_policy.md,lock their computers whenever they leave,Lock computers
+Q16,What security software must company devices have?,yes,it_policy.md,updated antivirus software,Antivirus
+Q17,Which websites must employees avoid using company networks?,yes,it_policy.md,malicious or unauthorized websites,Unauthorized websites
+Q18,What approval is needed before installing new software?,yes,it_policy.md,IT department approval before installing new software,IT approval
+Q19,Can employees share confidential information with unauthorized people?,yes,it_policy.md,share confidential company information with unauthorized people,Must not share
+Q20,Where should sensitive files be stored?,yes,it_policy.md,stored in approved company storage,Approved storage
+Q21,What should employees do if they receive suspected phishing emails?,yes,it_policy.md,report suspected phishing emails,Report phishing
+Q22,What security measure is required when accessing internal resources remotely?,yes,it_policy.md,approved VPN when accessing internal resources,VPN
+Q23,Where should important work files be saved?,yes,it_policy.md,Important work files must be saved,Approved storage
+Q24,What should employees do if company devices are lost or stolen?,yes,it_policy.md,reported to the IT department immediately,Report immediately
+Q25,What is the annual salary increment percentage for employees?,no,, ,Refuse
+Q26,How many weeks of paid maternity leave are provided?,no,, ,Refuse
+Q27,Does the company provide medical insurance for employees?,no,, ,Refuse
+Q28,What is the annual performance bonus amount?,no,, ,Refuse
+Q29,How much travel allowance do employees receive monthly?,no,, ,Refuse
+Q30,What is the company's retirement age for employees?,no,, ,Refuse

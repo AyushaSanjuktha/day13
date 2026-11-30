@@ -1,0 +1,31 @@
+id,question,answerable,generated_answer,cited_chunk_ids,answer_correct,citation_accuracy,correct_refusal,corrected_answer_correct
+Q01,How many casual leave days do employees receive annually?,yes,Employees receive 12 Casual Leave (CL) days per year [hr_leave_policy_1].,hr_leave_policy_1,0,1,,1
+Q02,How many sick leave days are provided annually?,yes,Employees receive 8 Sick Leave (SL) days per year [hr_leave_policy_1].,hr_leave_policy_1,0,1,,1
+Q03,By what date must carried-forward casual leave be used?,yes,Carried-forward casual leave must be used by March 31 [hr_leave_policy_7].,hr_leave_policy_7,1,1,,1
+Q04,How early must employees submit casual leave requests?,yes,Employees must submit Casual Leave (CL) requests at least 2 working days in advance [hr_leave_policy_2].,hr_leave_policy_2,1,1,,1
+Q05,What is the minimum password length required by the IT policy?,yes,The minimum password length required by the IT policy is 12 characters [it_policy_12].,it_policy_12,1,1,,1
+Q06,Is half-day casual leave allowed?,yes,"Yes, half-day casual leave is allowed [hr_leave_policy_2].",hr_leave_policy_2,1,1,,1
+Q07,When can employees request sick leave?,yes,Employees can request sick leave on the same day or within 2 working days after returning to work [hr_leave_policy_3].,hr_leave_policy_3,0,1,,1
+Q08,Within how many days must managers approve or reject leave requests?,yes,Managers must approve or reject leave requests within 2 working days [hr_leave_policy_4].,hr_leave_policy_4,1,1,,1
+Q09,Who can handle a leave request if the manager is unavailable?,yes,"If the manager is unavailable, a backup approver can handle the leave request [hr_leave_policy_4].",hr_leave_policy_4,1,1,,1
+Q10,Can employees take more leave than their available balance?,yes,Employees cannot exceed their available leave balance. Any additional leave days are treated as Leave Without Pay (LOP) and are subject to HR approval [hr_leave_policy_5].,hr_leave_policy_5,0,1,,1
+Q11,What happens when employees take additional leave beyond their balance?,yes,"When employees take additional leave beyond their available balance, it is treated as Leave Without Pay (LOP), which is subject to HR approval [hr_leave_policy_5].",hr_leave_policy_5,1,1,,1
+Q12,Until when can an employee cancel an approved leave request?,yes,Employees can cancel an approved leave request before the leave start date [hr_leave_policy_6].,hr_leave_policy_6,0,1,,1
+Q13,Can unused sick leave be carried forward?,yes,"No, sick leave (SL) cannot be carried forward [hr_leave_policy_7].",hr_leave_policy_7,0,1,,1
+Q14,Is multi-factor authentication mandatory for company accounts?,yes,"Yes, multi-factor authentication (MFA) is mandatory for all company accounts [it_policy_13].",it_policy_13,0,1,,1
+Q15,What should employees do when leaving their desks?,yes,Employees must lock their computers whenever they leave their desks [it_policy_14].,it_policy_14,0,1,,1
+Q16,What security software must company devices have?,yes,Company devices must have updated antivirus software [it_policy_14].,it_policy_14,1,1,,1
+Q17,Which websites must employees avoid using company networks?,yes,Employees must not access malicious or unauthorized websites using company networks [it_policy_15].,it_policy_15,1,1,,1
+Q18,What approval is needed before installing new software?,yes,Employees must obtain IT department approval before installing new software on company devices [it_policy_16].,it_policy_16,0,1,,1
+Q19,Can employees share confidential information with unauthorized people?,yes,"No, employees must not share confidential company information with unauthorized people [it_policy_17].",it_policy_17,1,1,,1
+Q20,Where should sensitive files be stored?,yes,Sensitive files must be stored in approved company storage [it_policy_17].,it_policy_17,0,1,,1
+Q21,What should employees do if they receive suspected phishing emails?,yes,Employees must report suspected phishing emails to the IT department immediately [it_policy_18].,it_policy_18,0,1,,1
+Q22,What security measure is required when accessing internal resources remotely?,yes,Employees working remotely must use the company's approved VPN when accessing internal resources [it_policy_19].,it_policy_19,1,1,,1
+Q23,Where should important work files be saved?,yes,Important work files must be saved in approved company storage [it_policy_20].,it_policy_20,0,1,,1
+Q24,What should employees do if company devices are lost or stolen?,yes,Lost or stolen company devices must be reported to the IT department immediately [it_policy_21].,it_policy_21,0,1,,1
+Q25,What is the annual salary increment percentage for employees?,no,I don't know based on the provided policies.,,,,1,
+Q26,How many weeks of paid maternity leave are provided?,no,I don't know based on the provided policies.,,,,1,
+Q27,Does the company provide medical insurance for employees?,no,I don't know based on the provided policies.,,,,1,
+Q28,What is the annual performance bonus amount?,no,I don't know based on the provided policies.,,,,1,
+Q29,How much travel allowance do employees receive monthly?,no,I don't know based on the provided policies.,,,,1,
+Q30,What is the company's retirement age for employees?,no,I don't know based on the provided policies.,,,,1,

@@ -1,0 +1,18 @@
+{
+    "ML Baseline": {
+        "accuracy": 0.894,
+        "macro_f1": 0.888
+    },
+    "Gemini Zero-shot": {
+        "ticket_id": "T0001",
+        "actual": "Medium",
+        "predicted": "High",
+        "correct": false
+    },
+    "Gemini Few-shot": {
+        "ticket_id": "T0001",
+        "actual": "Medium",
+        "predicted": "High",
+        "correct": false
+    }
+}
